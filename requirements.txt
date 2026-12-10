@@ -1,0 +1,7 @@
+torch
+segmentation-models-pytorch
+opencv-python-headless
+numpy
+streamlit
+pillow
+huggingface-hub
